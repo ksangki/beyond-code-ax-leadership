@@ -1,5 +1,8 @@
 # 코드 너머 AX 리더십 완성: 에이전트에게 맡기는 나, 팀을 이끄는 팀장, 제도를 정하는 임원
 
+**최신 개정 이력** · v1.3.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-ax-leadership/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8-AX-%EB%A6%AC%EB%8D%94%EC%8B%AD-%EC%99%84%EC%84%B1-v1.3.1.epub)
+
+
 > **초안 판본 (v1.3.1). 저자가 원고 전문을 검토하기 전에 공개한 판본입니다.** 내용은 바뀔 수 있습니다.
 
 에이전트에게 일을 맡기는 실무자, 사람과 에이전트가 섞인 팀을 이끄는 팀장, 그 팀들이 굴러갈 제도를 정하는 임원. AI 없이는 일이 돌지 않는 조직에서 리더가 할 일을 7부 23장으로 나눠, 부마다 같은 문제를 실무자, 팀장, 임원의 자리에서 차례로 다룬다.
@@ -60,6 +63,3 @@
 ## 라이선스
 
 책 내용은 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 라이선스로 배포됩니다. [book-writer](https://github.com/tobyilee/book-writer) 하네스 v2.4.0으로 만들었습니다.
-
-
-v1.3.1 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/beyond-code-ax-leadership/epub/%EC%BD%94%EB%93%9C-%EB%84%88%EB%A8%B8-AX-%EB%A6%AC%EB%8D%94%EC%8B%AD-%EC%99%84%EC%84%B1-v1.3.1.epub)
